@@ -1,0 +1,119 @@
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+.venv/
+venv/
+env/
+ENV/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# ============================================================
+# Ambiente / variáveis locais
+# ============================================================
+
+.env
+.env.*
+*.env
+
+
+# ============================================================
+# Logs
+# ============================================================
+
+logs*/
+*.log
+
+logs_bateria_final/
+logs_bateria_semantica/
+logs_estresse_semantico/
+
+
+# ============================================================
+# Zips e artefatos compactados
+# ============================================================
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+
+# ============================================================
+# Resultados brutos e temporários
+# ============================================================
+
+resultados_mcp/
+resultados_middleware/
+resultados_bateria_final/
+resultados_bateria_final_oficial*/
+resultados_bateria_complementar*/
+resultados_bateria_final_limpa_v3_*/
+resultados_bateria_semantica_v4_*/
+resultados_estresse_semantico_v4_*/
+resultados_reteste*/
+resultados_sensibilidade*/
+resultados_smoke*/
+resultados_teste_openloop_decimal/
+resultados_estrategias/
+
+# Saídas geradas automaticamente fora da pasta resultados/
+graficos_tabelas_semantica_v4/
+graficos_tabelas_estresse_semantico_v4/
+artefatos_v3_resultados/
+
+
+# ============================================================
+# CSVs soltos temporários
+# ============================================================
+
+resultados_c*.csv
+resumo_*.csv
+resultado_teste_api_batching.json
+
+
+# ============================================================
+# Saídas de testes diagnósticos
+# ============================================================
+
+tests/resultado_teste_api_batching.json
+tests/resultados_ttft_tpot/
+
+
+# ============================================================
+# Backups e arquivos antigos
+# ============================================================
+
+*_backup.py
+*backup*.py
+*.bak
+*.old
+*.orig
+
+
+# ============================================================
+# Sistema / editores
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

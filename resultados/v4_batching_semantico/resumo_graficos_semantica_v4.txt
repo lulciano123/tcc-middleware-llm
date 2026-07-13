@@ -1,0 +1,40 @@
+Resumo dos gráficos e tabelas — Bateria semântica V4
+======================================================================
+
+Configurações avaliadas:
+- Direto
+- Pass-through
+- Batch sem. 2
+- Batch sem. 4
+- Batch sem. 8
+
+Perfis avaliados:
+- Curto
+- Médio
+- Longo
+- Heterogêneo
+
+Destaque automático — perfil longo:
+- Menor latência média: Batch sem. 8 (74.5731s).
+- Maior throughput: Batch sem. 8 (0.3748 req/s).
+
+Teste extra de robustez heterogênea:
+- Batch sem. 2: taxa_sucesso=1.0000, json=1.0000, ids=1.0000.
+- Batch sem. 4: taxa_sucesso=0.8958, json=0.8958, ids=0.8958.
+- Batch sem. 8: taxa_sucesso=0.7500, json=0.7500, ids=0.7500.
+
+Arquivos gerados:
+- grafico_v4_latencia_media.png
+- grafico_v4_latencia_p95.png
+- grafico_v4_throughput.png
+- grafico_v4_taxa_sucesso.png
+- grafico_v4_semantic_json_valido.png
+- grafico_v4_semantic_ids_respondidos.png
+- grafico_v4_semantic_ids_faltantes.png
+- grafico_v4_robustez_taxa_sucesso.png
+- tabela_v4_desempenho.tex
+- tabela_v4_semantic_batch.tex
+- tabela_v4_robustez.tex
+
+Interpretação sugerida:
+A bateria V4 compara o envio individual de requisições com estratégias de batching semântico. Os resultados devem ser interpretados considerando duas dimensões: desempenho, medido por latência e throughput, e confiabilidade estrutural, medida por JSON válido, preservação de IDs e ausência de respostas faltantes. Dessa forma, a análise mostra não apenas se o batching semântico é mais rápido, mas também se ele mantém a separação correta das requisições lógicas.

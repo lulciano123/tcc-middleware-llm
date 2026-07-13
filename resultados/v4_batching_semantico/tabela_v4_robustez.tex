@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Resultados do teste extra de robustez heterogênea da V4.}
+\label{tab:v4-robustez}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Configuração & Req. lógicas & Execuções & Taxa sucesso & Latência média (s) & p95 (s) & Throughput (req/s) & JSON válido & IDs respondidos & IDs faltantes & Erros parsing \\
+\midrule
+Batch sem. 2 & 96.0000 & 2 & 1.0000 & 211.4533 & 394.7533 & 0.2357 & 1.0000 & 1.0000 & 0.0000 & 0.0000 \\
+Batch sem. 4 & 96.0000 & 2 & 0.8958 & 183.5959 & 344.1194 & 0.2348 & 0.8958 & 0.8958 & 10.0000 & 2.5000 \\
+Batch sem. 8 & 96.0000 & 2 & 0.7500 & 167.7962 & 291.1211 & 0.2245 & 0.7500 & 0.7500 & 24.0000 & 3.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

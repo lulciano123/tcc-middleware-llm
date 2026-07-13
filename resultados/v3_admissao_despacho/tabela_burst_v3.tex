@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrrrrrrrrrrr}
+\toprule
+Perfil & Carga & Alvo & Estratégia & Exec. & Req. & Sucessos & Erros & Sucesso (%) & Lat. média (s) & p95 (s) & Throughput & Espera (s) & Backend (s) & GPU máx. (%) & VRAM máx. (%) \\
+\midrule
+Curto & Burst c50 & Direto & Direto & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 1.442 & 2.510 & 18.682 & 0.000 & 1.442 & 85.000 & 32.787 \\
+Curto & Burst c50 & Middleware & Pass-through & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 1.489 & 2.539 & 17.701 & 0.000 & 1.471 & 84.000 & 32.650 \\
+Curto & Burst c50 & Middleware & Semáforo & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 1.397 & 2.529 & 17.714 & 1.181 & 0.201 & 82.000 & 32.650 \\
+Curto & Burst c50 & Middleware & FIFO & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 1.383 & 2.518 & 17.705 & 1.166 & 0.202 & 82.333 & 32.650 \\
+Curto & Burst c50 & Middleware & Batch estático & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 1.484 & 2.629 & 16.587 & 1.255 & 0.211 & 71.000 & 32.650 \\
+Curto & Burst c50 & Middleware & Batch dinâmico & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 1.458 & 2.765 & 16.594 & 1.231 & 0.208 & 72.000 & 32.650 \\
+Médio & Burst c50 & Direto & Direto & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 30.692 & 54.711 & 0.884 & 0.000 & 30.692 & 82.333 & 32.737 \\
+Médio & Burst c50 & Middleware & Pass-through & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 25.636 & 45.668 & 1.036 & 0.000 & 25.619 & 82.333 & 32.650 \\
+Médio & Burst c50 & Middleware & Semáforo & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 25.539 & 45.592 & 1.036 & 21.781 & 3.743 & 82.667 & 32.650 \\
+Médio & Burst c50 & Middleware & FIFO & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 25.442 & 45.303 & 1.043 & 21.706 & 3.721 & 83.000 & 32.650 \\
+Médio & Burst c50 & Middleware & Batch estático & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 25.555 & 45.462 & 1.032 & 21.804 & 3.729 & 83.000 & 32.650 \\
+Médio & Burst c50 & Middleware & Batch dinâmico & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 25.570 & 48.010 & 1.036 & 21.845 & 3.703 & 84.333 & 32.650 \\
+Longo & Burst c50 & Direto & Direto & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 99.585 & 178.014 & 0.269 & 0.000 & 99.585 & 82.667 & 32.650 \\
+Longo & Burst c50 & Middleware & Pass-through & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 83.855 & 149.147 & 0.316 & 0.000 & 83.837 & 82.667 & 32.650 \\
+Longo & Burst c50 & Middleware & Semáforo & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 80.783 & 144.863 & 0.326 & 68.848 & 11.921 & 82.667 & 32.650 \\
+Longo & Burst c50 & Middleware & FIFO & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 80.210 & 143.985 & 0.329 & 68.367 & 11.828 & 82.667 & 32.650 \\
+Longo & Burst c50 & Middleware & Batch estático & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 79.475 & 141.509 & 0.334 & 67.829 & 11.625 & 82.667 & 32.650 \\
+Longo & Burst c50 & Middleware & Batch dinâmico & 3 & 50.000 & 50.000 & 0.000 & 100.000 & 78.529 & 148.137 & 0.337 & 67.069 & 11.440 & 82.000 & 32.650 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Resultados consolidados do regime burst na bateria final V3.}
+\label{tab:resultados_burst_v3}
+\end{table}

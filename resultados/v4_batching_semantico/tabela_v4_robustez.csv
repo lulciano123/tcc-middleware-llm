@@ -1,0 +1,4 @@
+Configuração,Req. lógicas,Execuções,Taxa sucesso,Latência média (s),p95 (s),Throughput (req/s),JSON válido,IDs respondidos,IDs faltantes,Erros parsing
+Batch sem. 2,96.0,2,1.0,211.4533,394.7533,0.2357,1.0,1.0,0.0,0.0
+Batch sem. 4,96.0,2,0.8958,183.5959,344.1194,0.2348,0.8958,0.8958,10.0,2.5
+Batch sem. 8,96.0,2,0.75,167.7962,291.1211,0.2245,0.75,0.75,24.0,3.0

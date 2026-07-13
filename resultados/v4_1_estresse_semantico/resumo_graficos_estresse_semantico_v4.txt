@@ -1,0 +1,21 @@
+Resumo dos gráficos e tabelas — Estresse semântico V4.1
+======================================================================
+
+- Gemma 3 1B: nenhum lote com 100% de sucesso estrutural.
+- Gemma 4 E2B: até 24 mensagens.
+- Gemma 4 E4B: até 32 mensagens.
+
+Arquivos gerados:
+- grafico_maior_lote_sem_falha.png
+- grafico_sucesso_estrutural_barras.png
+- grafico_taxa_sucesso.png
+- grafico_ids_respondidos.png
+- grafico_ids_faltantes.png
+- grafico_latencia_media.png
+- grafico_throughput.png
+- grafico_tokens_totais.png
+- tabela_resumo_modelos.tex
+- tabela_comparativa_por_lote.tex
+
+Interpretação sugerida:
+Os resultados indicam que a robustez do batching semântico depende da capacidade do modelo de preservar a correspondência entre as requisições de entrada e as respostas geradas. O modelo Gemma 4 E4B manteve sucesso estrutural em todos os lotes testados, o Gemma 4 E2B apresentou falha apenas no lote 32, e o Gemma 3 1B não obteve 100% de sucesso estrutural em nenhum tamanho de lote avaliado.

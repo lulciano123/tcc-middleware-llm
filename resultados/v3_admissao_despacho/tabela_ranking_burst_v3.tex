@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Perfil & Carga & Estratégia & Sucessos & Erros & Lat. média (s) & p95 (s) & Throughput & Rank lat. & Rank p95 & Rank thr. \\
+\midrule
+Curto & Burst c50 & FIFO & 50.000 & 0.000 & 1.383 & 2.518 & 17.705 & 1.000 & 1.000 & 2.000 \\
+Curto & Burst c50 & Semáforo & 50.000 & 0.000 & 1.397 & 2.529 & 17.714 & 2.000 & 2.000 & 1.000 \\
+Curto & Burst c50 & Batch dinâmico & 50.000 & 0.000 & 1.458 & 2.765 & 16.594 & 3.000 & 5.000 & 4.000 \\
+Curto & Burst c50 & Batch estático & 50.000 & 0.000 & 1.484 & 2.629 & 16.587 & 4.000 & 4.000 & 5.000 \\
+Curto & Burst c50 & Pass-through & 50.000 & 0.000 & 1.489 & 2.539 & 17.701 & 5.000 & 3.000 & 3.000 \\
+Médio & Burst c50 & FIFO & 50.000 & 0.000 & 25.442 & 45.303 & 1.043 & 1.000 & 1.000 & 1.000 \\
+Médio & Burst c50 & Semáforo & 50.000 & 0.000 & 25.539 & 45.592 & 1.036 & 2.000 & 3.000 & 3.000 \\
+Médio & Burst c50 & Batch estático & 50.000 & 0.000 & 25.555 & 45.462 & 1.032 & 3.000 & 2.000 & 5.000 \\
+Médio & Burst c50 & Batch dinâmico & 50.000 & 0.000 & 25.570 & 48.010 & 1.036 & 4.000 & 5.000 & 2.000 \\
+Médio & Burst c50 & Pass-through & 50.000 & 0.000 & 25.636 & 45.668 & 1.036 & 5.000 & 4.000 & 4.000 \\
+Longo & Burst c50 & Batch dinâmico & 50.000 & 0.000 & 78.529 & 148.137 & 0.337 & 1.000 & 4.000 & 1.000 \\
+Longo & Burst c50 & Batch estático & 50.000 & 0.000 & 79.475 & 141.509 & 0.334 & 2.000 & 1.000 & 2.000 \\
+Longo & Burst c50 & FIFO & 50.000 & 0.000 & 80.210 & 143.985 & 0.329 & 3.000 & 2.000 & 3.000 \\
+Longo & Burst c50 & Semáforo & 50.000 & 0.000 & 80.783 & 144.863 & 0.326 & 4.000 & 3.000 & 4.000 \\
+Longo & Burst c50 & Pass-through & 50.000 & 0.000 & 83.855 & 149.147 & 0.316 & 5.000 & 5.000 & 5.000 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Ranking das estratégias do middleware no regime burst.}
+\label{tab:ranking_burst_v3}
+\end{table}

@@ -1,0 +1,4 @@
+Modelo,Maior lote sem falha estrutural,Lotes testados,Observação
+Gemma 3 1B,Nenhum,"4, 8, 12, 16, 20, 24, 32",Nenhum lote testado teve 100% de sucesso estrutural.
+Gemma 4 E2B,24,"4, 8, 12, 16, 20, 24, 32",Maior lote sem falha estrutural: 24.
+Gemma 4 E4B,32,"4, 8, 12, 16, 20, 24, 32",Modelo suportou todos os lotes até 32 sem falha estrutural.

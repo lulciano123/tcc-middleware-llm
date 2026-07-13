@@ -1,0 +1,23 @@
+RESUMO AUTOMÁTICO - BATERIA FINAL LIMPA V3
+============================================================
+
+Execuções consolidadas somadas: 108
+
+Alertas: nenhum alerta registrado.
+
+Principais leituras sugeridas:
+- A bateria final V3 combina dois regimes: burst e open-loop.
+- No burst, todas as estratégias foram avaliadas com 50 requisições concorrentes.
+- No open-loop, as taxas foram ajustadas por perfil para evitar carga artificialmente extrema.
+- A ausência de erros/timeouts permite usar a V3 como bateria principal do Capítulo 5.
+- Os testes diagnósticos anteriores podem ser descritos como etapa de calibração do timeout.
+
+Melhores estratégias por latência média no burst:
+- Curto: FIFO (1.383s)
+- Médio: FIFO (25.442s)
+- Longo: Batch dinâmico (78.529s)
+
+Melhores estratégias por latência média no open-loop:
+- Curto: FIFO (0.121s)
+- Médio: Semáforo (3.258s)
+- Longo: FIFO (10.494s)

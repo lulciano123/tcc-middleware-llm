@@ -1,0 +1,17 @@
+# Servidor do middleware
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Cliente HTTP assíncrono
+httpx>=0.27
+
+# Processamento e análise de dados
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+
+# Gráficos
+matplotlib>=3.8
+
+# Monitoramento de hardware/sistema
+psutil>=5.9

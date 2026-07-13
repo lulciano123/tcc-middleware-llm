@@ -1,0 +1,4 @@
+modelo,maior_lote_sem_falha,lotes_testados,num_lotes_testados,observacao,modelo_label,modelo_ordem
+google_gemma-3-1b,,"4, 8, 12, 16, 20, 24, 32",7,Nenhum lote testado teve 100% de sucesso estrutural.,Gemma 3 1B,0
+google_gemma-4-e2b,24.0,"4, 8, 12, 16, 20, 24, 32",7,Maior lote sem falha estrutural: 24.,Gemma 4 E2B,1
+gemma-4-e4b,32.0,"4, 8, 12, 16, 20, 24, 32",7,Modelo suportou todos os lotes até 32 sem falha estrutural.,Gemma 4 E4B,2

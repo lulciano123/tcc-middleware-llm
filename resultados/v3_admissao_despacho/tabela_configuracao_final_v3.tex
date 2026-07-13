@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ll}
+\toprule
+Item & Configuração \\
+\midrule
+Modelo & gemma-4-e4b \\
+Servidor de inferência & LM Studio local \\
+MCP & 4 \\
+Modo burst & 50 requisições concorrentes \\
+Perfis burst & curto, médio e longo \\
+Modo open-loop curto & 10 req/s por 60s \\
+Modo open-loop médio & 1 req/s por 60s \\
+Modo open-loop longo & 0,3 req/s por 180s \\
+Repetições por cenário & 3 \\
+Timeout cliente & 300s \\
+Timeout backend no middleware & 240s \\
+Estratégias & direto, pass-through, semáforo, FIFO, batching lógico estático e batching lógico dinâmico \\
+\bottomrule
+\end{tabular}
+}
+\caption{Configuração final da bateria experimental V3.}
+\label{tab:configuracao_final_v3}
+\end{table}
